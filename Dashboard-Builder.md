@@ -6,6 +6,10 @@ Goals:
 - Generate a shared specification for views (plots and tables), which we can generate with any of the view builders
 - We want editing to feel responsive
 
+## Panel developer experience
+
+In order for the dashboard builder to be successful we want the process to feel responsive and give the user a view of the dashboard they are building. To achieve the desired responsiveness we have to extend Panel to add "hot reload" functionality, which updates the dashboard as you are editing.
+
 ## Builder pipeline
 
 A Lumen GUI simply has to have the ability to declare `Source`, `Filter`, `Transform` and `View` objects. The easiest way to construct this from scratch is a builder pipeline which provides a step-by-step pipeline constructing a full yaml specification.
