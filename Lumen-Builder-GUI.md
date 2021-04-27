@@ -25,7 +25,7 @@ Questions:
 
 ### 2. Config screen
 
-The config screen sets up various high-level configuration options for the dashboard, e.g. the title, theme, template, overall layout etc. This is a pretty straightforward form and there's very little complexity here.
+The config screen sets up various high-level configuration options for the dashboard, e.g. the title, theme, (panel) template, overall layout etc. This is a pretty straightforward form and there's very little complexity here.
 
 ### 3. Source Screen
 
