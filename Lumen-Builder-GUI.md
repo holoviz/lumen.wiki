@@ -16,12 +16,12 @@ The landing screen is designed to have a few purposes:
 - a. Launch into the wizard with a completely empty dashboard specification
 - b. Upload an existing dashboard specification
 - c. Select an existing dashboard specification
-- d. Select from existing source components to add
 
 Questions:
 
 1. How should the persistence work? Do we persist components to yaml snippets on disk or a sqlite database?
 2. How should support for "templated components" work? Components with hard-coded configuration may not be reusable so how do we set up components with parameters that can be filled in?
+3. What does a gallery entry for a dashboard look like?
 
 ### 2. Config screen
 
