@@ -27,9 +27,9 @@ Questions:
 
 The config screen sets up various high-level configuration options for the dashboard, e.g. the title, theme, (panel) template, overall layout etc. This is a pretty straightforward form and there's very little complexity here.
 
-### 3. Source Screen
+### 3. Sources Screen
 
-The Source screen allows adding, viewing and editing sources which have been added. This will be a "gallery view" with individual "cards" which summarize each source. Each card has edit and preview buttons and a toggle to add and remove them from the dashboard.
+The Sources screen allows adding, viewing and editing sources which have been added. This will be a "gallery view" with individual "cards" which summarize each source. Each card has edit and preview buttons and a toggle to add and remove them from the dashboard.
 
 Questions:
 
@@ -37,9 +37,9 @@ Questions:
 2. Do we require users to express faceting/filtering at this level?
 3. How do custom user sources provide a nice UI experience? Can we auto-generate a nice UI?
 
-### 4. View Screen
+### 4. Views Screen
 
-The View screen allows adding, viewing and editing "View" components. This will also take the form of a "gallery view" with individual "cards" to summarize each view. Each card has edit and preview buttons and a toggle to add and remove the view from the dashboard.
+The Views screen allows adding, viewing and editing "View" components. This will also take the form of a "gallery view" with individual "cards" to summarize each view. Each card has edit and preview buttons and a toggle to add and remove the view from the dashboard.
 
 Questions:
 
