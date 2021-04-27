@@ -27,7 +27,7 @@ Questions:
 
 The config screen sets up various high-level configuration options for the dashboard, e.g. the title, theme, template, overall layout etc. This is a pretty straightforward form and there's very little complexity here.
 
-### 2. Source Screen
+### 3. Source Screen
 
 The Source screen allows adding, viewing and editing sources which have been added. This will be a "gallery view" with individual "cards" which summarize each source. Each card has edit and preview buttons and a toggle to add and remove them from the dashboard.
 
@@ -37,7 +37,7 @@ Questions:
 2. Do we require users to express faceting/filtering at this level?
 3. How do custom user sources provide a nice UI experience? Can we auto-generate a nice UI?
 
-### 3. View Screen
+### 4. View Screen
 
 The View screen allows adding, viewing and editing "View" components. This will also take the form of a "gallery view" with individual "cards" to summarize each view. Each card has edit and preview buttons and a toggle to add and remove the view from the dashboard.
 
@@ -47,7 +47,7 @@ Questions:
 2. For a source+view which is to be faceted how do we express this? Do we require declaring the faceting at the view level? Without expressing this we cannot preview!
 3. How do custom user views provide a nice UI experience? Can we auto-generate a nice UI?
 
-### 4. Target/Layout Screen
+### 5. Target/Layout Screen
 
 Once users have declared sources and views derived from those sources they need to group those views into what is currently referred to as "targets" or "layout templates". There are multiple steps towards declaring a target:
 
@@ -58,7 +58,7 @@ Once users have declared sources and views derived from those sources they need 
 
 The main issue to settle here is once again related to how filtering/faceting is declared, since only views which share the same source and filtering/faceting can be grouped together.
 
-### 5. Deploy Screen
+### 6. Deploy Screen
 
 Once the full specification is complete we can do one of the following:
 
