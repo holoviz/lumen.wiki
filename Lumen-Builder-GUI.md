@@ -13,9 +13,9 @@ The Lumen Builder is an essential piece to market Lumen as a general dashboard b
 
 The landing screen is designed to have a few purposes:
 
-- a. Launch into the wizard with a completely empty template
-- b. Upload an existing template
-- c. Select an existing template
+- a. Launch into the wizard with a completely empty dashboard specification
+- b. Upload an existing dashboard specification
+- c. Select an existing dashboard specification
 - d. Select from existing source components to add
 
 Questions:
