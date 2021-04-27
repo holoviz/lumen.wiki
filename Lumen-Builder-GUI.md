@@ -2,7 +2,7 @@ The Lumen Builder is an essential piece to market Lumen as a general dashboard b
 
 ## Goals
 
-- End-to-end workflow for declaring/importing data sources, declaring filters, transforms and finally views and lay them out on the page
+- End-to-end workflow for declaring/importing data sources, declaring filters, transforms, and finally views, then lay them out on the page
 - Specify reusable components to declare sources and have the ability to persist these
 - Import existing components and entire dashboard specifications to modify/adapt them
 - All components should be pluggable
@@ -13,10 +13,10 @@ The Lumen Builder is an essential piece to market Lumen as a general dashboard b
 
 The landing screen is designed to have a few purposes:
 
-a. Launch into the wizard with a completely empty template
-b. Upload an existing template
-c. Select an existing template
-d. Select from existing source components to add
+- a. Launch into the wizard with a completely empty template
+- b. Upload an existing template
+- c. Select an existing template
+- d. Select from existing source components to add
 
 Questions:
 
