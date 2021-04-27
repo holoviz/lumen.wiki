@@ -1,4 +1,4 @@
-The Lumen Builder is an essential piece to market Panel as a general dashboard builder tool to non-expert users.
+The Lumen Builder is an essential piece to market Lumen as a general dashboard builder tool to non-expert users.
 
 ## Goals
 
